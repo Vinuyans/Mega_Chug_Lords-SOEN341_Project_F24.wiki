@@ -11,7 +11,7 @@ Welcome to the Mega_Chug_Lords-SOEN341_Project_F24 wiki!
 ## What we are using and why
 
 Our current stack is as follows:
-- Frontend: React, Tailwind
+- Frontend: React, Tailwind, CSS
 - Backend: Express, Mongoose, MongoDB, Node
 
 We decided to go with a classic MERN since most of the team had experience with Javascript. Express and Mongoose paired with MongoDB are used in the backend due to their simplified syntax and ease of setup. MongoDB is a great NoSQL choice of database since we are dealing with JS Objects which are easy to convert to JSON therefore streamlining data persistence. Mongoose simplifies the interaction with MongoDB by giving simplified functions. Express also contains simple enough syntax helping us setting our routes for our API. For the frontend, React is used to quickly make functional components that are then pieced together to build a complete app with the help of React Hooks such as useState and useEffect. Then Tailwind is used to accelerate some styling.
